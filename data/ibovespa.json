@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17 18:52 UTC",
-  "total_records": 7917,
+  "last_updated": "2026-12-18 18:42 UTC",
+  "total_records": 7918,
   "source": "Yahoo Finance (^BVSP)",
   "data": [
     {
@@ -63333,10 +63333,18 @@
     },
     {
       "date": "2026-12-17",
-      "close": 165033.72,
-      "open": 163644.16,
-      "high": 165829.3,
-      "low": 163644.16,
+      "close": 165026.0,
+      "open": 163644.0,
+      "high": 165829.0,
+      "low": 163644.0,
+      "volume": 10412400
+    },
+    {
+      "date": "2026-12-18",
+      "close": 164824.91,
+      "open": 165024.98,
+      "high": 165255.08,
+      "low": 163721.62,
       "volume": 0
     }
   ]
